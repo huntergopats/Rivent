@@ -1,0 +1,6 @@
+# local/editor + Claude session config
+.claude/
+# local-only artifacts (not part of the deployed site)
+index.premium-backup.html
+*.zip
+*.mp4
